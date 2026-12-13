@@ -62,7 +62,7 @@ FORM: Linear project directory following the user's Zara Zhang reference; no cus
 
 把好用的做事方法，整理成 Agent 可以反复执行的工作流。
 
-✅ [**dida-task-skill**](https://github.com/StoneLL1/dida-task-skill) · <!--stars:dida-task-skill-->7<!--/stars--> stars<br>
+✅ [**dida-task-skill**](https://github.com/StoneLL1/dida-task-skill) · <!--stars:dida-task-skill-->8<!--/stars--> stars<br>
 用自然语言管理滴答清单 / TickTick：从通知里提取任务，识别日期、检查重复，并按项目归类。通过 MCP 连接。
 
 🧭 [**agents-md-init**](https://github.com/StoneLL1/agents-md-init) · <!--stars:agents-md-init-->8<!--/stars--> stars<br>

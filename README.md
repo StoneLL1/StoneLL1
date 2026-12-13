@@ -54,7 +54,7 @@ Capture formulas from screenshots and paste LaTeX or Markdown into Word / WPS wi
 
 Practical ways of working, packaged so an agent can follow them again.
 
-✅ [**dida-task-skill**](https://github.com/StoneLL1/dida-task-skill) · <!--stars:dida-task-skill-->7<!--/stars--> stars<br>
+✅ [**dida-task-skill**](https://github.com/StoneLL1/dida-task-skill) · <!--stars:dida-task-skill-->8<!--/stars--> stars<br>
 Manage TickTick tasks in natural language: extract actions from announcements, parse dates, check duplicates, and route tasks to projects. Connects through MCP.
 
 🧭 [**agents-md-init**](https://github.com/StoneLL1/agents-md-init) · <!--stars:agents-md-init-->8<!--/stars--> stars<br>
