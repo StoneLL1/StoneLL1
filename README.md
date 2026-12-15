@@ -16,7 +16,7 @@ My work centers on the engineering around the model: shaping context, orchestrat
 
 Turn scattered experience into a resume you can send. An agent asks follow-up questions, checks the facts, shapes the content, and helps you choose a template and refine it in a browser before exporting a PDF.
 
-[**resume-builder**](https://github.com/StoneLL1/resume-builder) · <!--stars:resume-builder-->174<!--/stars--> stars<br>
+[**resume-builder**](https://github.com/StoneLL1/resume-builder) · <!--stars:resume-builder-->175<!--/stars--> stars<br>
 Chinese and English resumes, 18 templates, and Typst typesetting.
 
 <details>
@@ -37,7 +37,7 @@ Less time on repetitive steps. More time for the work you care about.
 🗒️ [**FloatDo**](https://floatdo.cn)<br>
 Edge-docked sticky notes and local clipboard history. Capture text, tasks, images, and files, and find what you copied earlier.
 
-📋 [**NeatCopy**](https://github.com/StoneLL1/NeatCopy) · <!--stars:NeatCopy-->41<!--/stars--> stars<br>
+📋 [**NeatCopy**](https://github.com/StoneLL1/NeatCopy) · <!--stars:NeatCopy-->42<!--/stars--> stars<br>
 Copy, process, paste. Clean up line breaks and formatting, or use AI to translate, rewrite, and summarize. For Windows and macOS.
 
 🗂️ [**LLM Wiki Desktop**](https://github.com/StoneLL1/llm-wiki-desktop) · <!--stars:llm-wiki-desktop-->13<!--/stars--> stars<br>

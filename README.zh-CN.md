@@ -24,7 +24,7 @@ FORM: Linear project directory following the user's Zara Zhang reference; no cus
 
 从零散经历到一份可投递的简历：让 Agent 主动追问、核对事实、组织内容，再选模板、在网页中精修，最后导出 PDF。
 
-[**resume-builder**](https://github.com/StoneLL1/resume-builder) · <!--stars:resume-builder-->174<!--/stars--> stars<br>
+[**resume-builder**](https://github.com/StoneLL1/resume-builder) · <!--stars:resume-builder-->175<!--/stars--> stars<br>
 支持中英文简历，提供 18 套模板，使用 Typst 排版。
 
 <details>
@@ -45,7 +45,7 @@ FORM: Linear project directory following the user's Zara Zhang reference; no cus
 🗒️ [**FloatDo**](https://floatdo.cn)<br>
 贴边便笺与本地剪贴板历史。随手记录文字、待办、图片和文件，找回复制过的内容。
 
-📋 [**NeatCopy**](https://github.com/StoneLL1/NeatCopy) · <!--stars:NeatCopy-->41<!--/stars--> stars<br>
+📋 [**NeatCopy**](https://github.com/StoneLL1/NeatCopy) · <!--stars:NeatCopy-->42<!--/stars--> stars<br>
 复制、处理、直接粘贴。清理多余换行和混乱格式，也能用 AI 翻译、润色和摘要。支持 Windows 与 macOS。
 
 🗂️ [**LLM Wiki Desktop**](https://github.com/StoneLL1/llm-wiki-desktop) · <!--stars:llm-wiki-desktop-->13<!--/stars--> stars<br>
